@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Billing - Beauty Salon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>Beauty Salon</h2>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="billing.html">Billing</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section>
+    <h1>Book Appointment</h1>
+
+    <input type="text" id="custName" placeholder="Enter Your Name"><br><br>
+    <input type="date" id="appDate"><br><br>
+    <input type="time" id="appTime"><br><br>
+
+    <h2>Selected Services</h2>
+    <div id="billList"></div>
+
+    <h2>Total: ₹ <span id="total">0</span></h2>
+
+    <button onclick="payNow()">Proceed to Payment</button>
+
+    <div id="paymentMessage"></div>
+    <h3>Rate Our Service</h3>
+
+<div class="star-rating">
+    <span class="star" onclick="rate(1)">★</span>
+    <span class="star" onclick="rate(2)">★</span>
+    <span class="star" onclick="rate(3)">★</span>
+    <span class="star" onclick="rate(4)">★</span>
+    <span class="star" onclick="rate(5)">★</span>
+</div>
+
+<p id="ratingMessage"></p>
+
+    <h3>Billing History</h3>
+    <div id="history"></div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
